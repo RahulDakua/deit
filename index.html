@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gym Diet Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🏋️ Gym Diet Tracker</h1>
+
+  <!-- CAMERA VIEW -->
+  <video id="video" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+
+  <!-- CAMERA CONTROLS -->
+  <button onclick="startCamera()">📷 Open Camera</button>
+  <button onclick="takePhoto()">📸 Capture Food</button>
+
+  <!-- FOOD INPUT -->
+  <div class="form">
+    <label>Food Item</label>
+    <select id="foodSelect"></select>
+
+    <label>Quantity (grams)</label>
+    <input type="number" id="quantity" value="100">
+
+    <button onclick="calculateNutrition()">Calculate</button>
+  </div>
+
+  <!-- RESULT -->
+  <div id="result"></div>
+
+  <script src="foodData.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
